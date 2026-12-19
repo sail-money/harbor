@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "kind": "crystallized"
   },
-  "digest": "sha256:288cec95aad28dbff9ab0f3ea3728168a7fead3f1d770c15c70cb7fe9dd54e5d",
+  "digest": "sha256:ef0426b8460fa4f10351f8c5e922c217ea776ed21857f44404467a8016f1d51b",
   "contents": [
     {
       "path": ".agents/skill-registry.json",
@@ -63,8 +63,8 @@
     },
     {
       "path": ".agents/skills/sailor-bridge/SKILL.md",
-      "sha256": "2eae0ec9356833be8fbf5960dd7d8547285dda4e9ad7c1ba5c6344a71aea0fa9",
-      "bytes": 9213,
+      "sha256": "8ccc2823f1ccd1666438d092d08b3334a52afceddcfd71a6345a8377b584e738",
+      "bytes": 9336,
       "role": "agent-surface"
     },
     {
@@ -171,8 +171,8 @@
     },
     {
       "path": ".agents/skills/sailor-portfolio/SKILL.md",
-      "sha256": "e5a5245c33382317736b572a781cad8cedb0e299e68d65bd7ec6e2915d60c76e",
-      "bytes": 16328,
+      "sha256": "8ee5e052919271f0438fa789cace427bc25cbeb90eb71db9ace28cd689d2d21a",
+      "bytes": 16346,
       "role": "agent-surface"
     },
     {
@@ -189,8 +189,8 @@
     },
     {
       "path": ".agents/skills/sailor-portfolio/references/portfolio-config.md",
-      "sha256": "c9fb7e54630f5471be546657bc41d3717ce21b76e686dfc2622e047ed27e4c99",
-      "bytes": 11417,
+      "sha256": "5b637dea8cd27cc527803561662979abf3117df9ee30d74f195f2e0071623e9b",
+      "bytes": 10970,
       "role": "agent-surface"
     },
     {
@@ -399,20 +399,20 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "6c844c112a2913bb6e88baea02ae9373f6a906430e59194bc667caa9c880d5f0",
-      "bytes": 4024,
+      "sha256": "94f26feb5728038f334a42f2683373d2aa7df6d68b21d137ac8cf0c96e1c4767",
+      "bytes": 4945,
       "role": "agent-surface"
     },
     {
       "path": "README.md",
-      "sha256": "249807e0637ccf5c5c1756f934aa69da41f449308cad73190bbc97f0b1a73d7c",
-      "bytes": 27544,
+      "sha256": "6009ff10d9b019abdbdb1608eb0728741a0037155c6c8588380fef502ca34c78",
+      "bytes": 28098,
       "role": "agent-surface"
     },
     {
       "path": "basket.json",
-      "sha256": "88aec85f180f8847c50618ff00f01915f77df9e2ce9c6232d140ab086466cf8d",
-      "bytes": 5205,
+      "sha256": "17113bc1d9eaaaed7f02695551d29faa50ec28219b4b01c1512ed98b26c12719",
+      "bytes": 5553,
       "role": "agent-surface"
     },
     {
@@ -464,6 +464,12 @@
       "role": "contract"
     },
     {
+      "path": "contracts/mandates/CctpV2BridgePermission.sol",
+      "sha256": "9f143be3453963c8d961e2a673aee8292b64e88d0f6bf5b3d2939d6a29ebdba3",
+      "bytes": 5075,
+      "role": "contract"
+    },
+    {
       "path": "contracts/mandates/ExactInputSwapPermission.sol",
       "sha256": "3389978bbd64d6fdf20a379321f6d9d96a442762bf6a8e28ac79f3661271343f",
       "bytes": 9593,
@@ -494,6 +500,12 @@
       "role": "contract"
     },
     {
+      "path": "contracts/test/CctpV2BridgePermission.t.sol",
+      "sha256": "33ff846eb101f58fa666d0d83e20b9e1edeebc2e1aefe617a9916b75f7e27211",
+      "bytes": 4922,
+      "role": "contract"
+    },
+    {
       "path": "contracts/test/ExactInputSwapPermission.t.sol",
       "sha256": "b8d05fe6e68968f2fcb5c25b3140fd800fe216961efa6924c1a3e028057f68bf",
       "bytes": 21881,
@@ -512,6 +524,12 @@
       "role": "agent-surface"
     },
     {
+      "path": "docs/CCTP_V2_MIGRATION.md",
+      "sha256": "8c953b7b85d0a2537e89bcf75a88cc71141ee7f7d779a0372ef2a5420855f76b",
+      "bytes": 6159,
+      "role": "agent-surface"
+    },
+    {
       "path": "docs/README.md",
       "sha256": "dd74aa2334d806b1adbfb93f3d453d991fca6edca6c9c61930317ef178acc161",
       "bytes": 144,
@@ -519,9 +537,15 @@
     },
     {
       "path": "package.json",
-      "sha256": "e43ac0fc09e6680d0a5f8534da9cd2b89fe3033a009ed2a8ba476a8af3af8aff",
-      "bytes": 1568,
+      "sha256": "2ae649e787104689000ffeb59db3841aa404be1edbd7af90f6d49abf1e7e0851",
+      "bytes": 1573,
       "role": "config"
+    },
+    {
+      "path": "scripts/prepare-cctp-v2.mjs",
+      "sha256": "4e995ce5fbc77426e72f142ecbed96aa215142650c2f7cfd8352629c51b08195",
+      "bytes": 4551,
+      "role": "agent-surface"
     },
     {
       "path": "scripts/run-until-settled.sh",
@@ -549,14 +573,20 @@
     },
     {
       "path": "src/agent.test.ts",
-      "sha256": "92c4d34d78644f2d68a21d99ddd013c6c7c7bae8b672f104f405c039459ce10c",
-      "bytes": 65842,
+      "sha256": "2fda92a8107e277a14a08c40c2560bf65c985f700290bc99c34dcf0c0951526f",
+      "bytes": 72759,
       "role": "agent-surface"
     },
     {
       "path": "src/agent.ts",
-      "sha256": "b312a39548829678a0dc37b8e0b73b47e2e57f662f9df0cd4312e523de5b1b5a",
-      "bytes": 74351,
+      "sha256": "2111d2ea15c5a25f61de054ec795dc0877996bb715ffa361a87e67e0d95205ca",
+      "bytes": 78148,
+      "role": "agent-surface"
+    },
+    {
+      "path": "src/cctp-v2.ts",
+      "sha256": "0011b8bccdd640edab445355129f913a194daf0a938aad73ca5187141046aade",
+      "bytes": 2962,
       "role": "agent-surface"
     },
     {
@@ -593,6 +623,6 @@
   },
   "provenance": {
     "producedBy": "aadopico",
-    "producedAt": "2026-09-11T14:23:16.009Z"
+    "producedAt": "2026-12-19T10:07:05.539Z"
   }
 }
