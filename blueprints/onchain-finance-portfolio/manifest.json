@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "kind": "crystallized"
   },
-  "digest": "sha256:d412023eb4851541c8b878949ba7af0aad4a4262b4a24695692d2afd842cb46c",
+  "digest": "sha256:ef0426b8460fa4f10351f8c5e922c217ea776ed21857f44404467a8016f1d51b",
   "contents": [
     {
       "path": ".agents/skill-registry.json",
@@ -63,8 +63,8 @@
     },
     {
       "path": ".agents/skills/sailor-bridge/SKILL.md",
-      "sha256": "2eae0ec9356833be8fbf5960dd7d8547285dda4e9ad7c1ba5c6344a71aea0fa9",
-      "bytes": 9213,
+      "sha256": "8ccc2823f1ccd1666438d092d08b3334a52afceddcfd71a6345a8377b584e738",
+      "bytes": 9336,
       "role": "agent-surface"
     },
     {
@@ -171,8 +171,8 @@
     },
     {
       "path": ".agents/skills/sailor-portfolio/SKILL.md",
-      "sha256": "e5a5245c33382317736b572a781cad8cedb0e299e68d65bd7ec6e2915d60c76e",
-      "bytes": 16328,
+      "sha256": "8ee5e052919271f0438fa789cace427bc25cbeb90eb71db9ace28cd689d2d21a",
+      "bytes": 16346,
       "role": "agent-surface"
     },
     {
@@ -189,8 +189,8 @@
     },
     {
       "path": ".agents/skills/sailor-portfolio/references/portfolio-config.md",
-      "sha256": "c9fb7e54630f5471be546657bc41d3717ce21b76e686dfc2622e047ed27e4c99",
-      "bytes": 11417,
+      "sha256": "5b637dea8cd27cc527803561662979abf3117df9ee30d74f195f2e0071623e9b",
+      "bytes": 10970,
       "role": "agent-surface"
     },
     {
@@ -405,8 +405,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "bdfcba0b3196eb0452ec56b46d4f836367692169aff20d60ad18b4b766232a56",
-      "bytes": 28059,
+      "sha256": "6009ff10d9b019abdbdb1608eb0728741a0037155c6c8588380fef502ca34c78",
+      "bytes": 28098,
       "role": "agent-surface"
     },
     {
@@ -537,8 +537,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "e43ac0fc09e6680d0a5f8534da9cd2b89fe3033a009ed2a8ba476a8af3af8aff",
-      "bytes": 1568,
+      "sha256": "2ae649e787104689000ffeb59db3841aa404be1edbd7af90f6d49abf1e7e0851",
+      "bytes": 1573,
       "role": "config"
     },
     {
@@ -623,6 +623,6 @@
   },
   "provenance": {
     "producedBy": "aadopico",
-    "producedAt": "2026-12-03T20:28:57.648Z"
+    "producedAt": "2026-12-19T10:07:05.539Z"
   }
 }
